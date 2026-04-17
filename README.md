@@ -1,0 +1,2 @@
+# Spore_SHUTUPVEGGIETALES
+fu y tovsadtsuobuisnapuadsudsnasmiadmpuahuonsyngyai ndygnbpgsabgpabgycpbgcpnaupoahnpaayanyganaupnaygaagnua
